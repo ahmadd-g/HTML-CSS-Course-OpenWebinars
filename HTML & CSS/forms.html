@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1 style="text-align: center;">HOJA DE INSCRIPCIÓN <br>EN LOS CICLOS FORMATIVOS DE GRADO SUPERIOR</h1>
+  
+  <form action="index.php" method="post" style="width: 75%; margin: auto;">
+    <fieldset style="background-color: rgb(204, 203, 203);">
+      <legend style="border: 1px solid black; background-color: white;">Datos Personales</legend>
+      <table>
+        <tr>
+          <td>
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required>
+          </td>
+          <td>
+            <label for="apellidos">Apellidos:</label> <br>
+            <input type="text" id="apellidos" name="apellidos" required>
+          </td>
+          <td>
+            <label for="dni">DNI:</label> <br>
+            <input type="text" id="dni" name="dni" required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="locality">Localidad Nacimiento</label> <br>
+            <input list="localidades" id="localidad" name="localidad" required>
+            <datalist id="localidades">
+              <option value="Sevilla">Sevilla</option>
+              <option value="Madrid">Madrid</option>
+              <option value="Barcelona">Barcelona</option>
+              <option value="Valencia">Valencia</option>
+              <option value="Murcia">Murcia</option>
+              <option value="Granada">Granada</option>
+              <option value="Segovia">Segovia</option>
+              <option value="Toledo">Toledo</option>
+              <option value="Almería">Almería</option>
+              <option value="Córdoba">Córdoba</option>
+              <option value="Huelva">Huelva</option>
+              <option value="Jaén">Jaén</option>
+              <option value="Málaga">Málaga</option>
+              <option value="Zaragoza">Zaragoza</option>
+              <option value="Valladolid">Valladolid</option>
+              <option value="Asturias">Asturias</option>
+              <option value="Cantabria">Cantabria</option>
+              <option value="Galicia">Galicia</option>
+              <option value="La Rioja">La Rioja</option>
+              <option value="Cádiz">Cádiz</option>
+            </datalist>
+          </td>
+          <td>
+            <label for="provincia">Provincia:</label> <br>
+            <select id="provincia">
+              <option value="" disabled selected>- selecciona -</option>
+              <option value="Sevilla">Sevilla</option>
+              <option value="Madrid">Madrid</option>
+              <option value="Barcelona">Barcelona</option>
+              <option value="Valencia">Valencia</option>
+              <option value="Murcia">Murcia</option>
+              <option value="Granada">Granada</option>
+              <option value="Segovia">Segovia</option>
+              <option value="Toledo">Toledo</option>
+              <option value="Almería">Almería</option>
+              <option value="Córdoba">Córdoba</option>
+              <option value="Huelva">Huelva</option>
+              <option value="Jaén">Jaén</option>
+              <option value="Málaga">Málaga</option>
+              <option value="Zaragoza">Zaragoza</option>
+              <option value="Valladolid">Valladolid</option>
+              <option value="Asturias">Asturias</option>
+              <option value="Cantabria">Cantabria</option>
+              <option value="Galicia">Galicia</option>
+              <option value="La Rioja">La Rioja</option>
+              <option value="Cádiz">Cádiz</option>
+            </select>
+          </td>
+          <td>
+            <label for="birthdate">Fecha de Nacimiento:</label> <br>
+            <input type="date" name="" id="">
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+          <label for="dirección">Dirección:</label> <br>
+          <input style="width: 250px;" type="text" id="dirección" required>
+          </td>
+          <td>
+            <label for="postal">Código Postal:</label> <br>
+            <input type="text" id="postal">
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+    <fieldset style="background-color: rgb(216, 216, 136);">
+      <legend style="border: 1px solid black; background-color: white;">Forma de Acceso</legend>
+      <div style="margin-left: -36px;">
+        <ul style="list-style: none;">
+          <li>
+            <input type="radio" id="direct" value="Direct" name="chooses">
+          <label for="direct">Directo</label>
+          </li>
+          <ul style="list-style: none;">
+            <li>
+              <input type="radio" id="logse" value="logse" name="choose">
+              <label for="logse">Bachillerato LOGSE. Modalidad</label>
+              <input type="text">
+            </li>
+            <li>
+              <input type="radio" id="experimental" value="experimental" name="choose">
+              <label for="experimental">Bachillerato Experimental</label> <br>
+              <input type="radio" id="cou" value="cou" name="choose">
+              <label for="cou">COU. Opción</label>
+              <input type="text"> <br>
+              <input type="radio" value="fp2" id="fp2" name="choose">
+              <label for="fp2">FP2</label> <br>
+              <input type="radio" value="otros" name="choose" id="otros">
+              <label for="otros">Otros (especifique)</label>
+              <input type="text" id="otros">
+            </li>
+          </ul>
+          <li>
+            <input type="radio" value="free-trial" name="chooses" id="free-trial">
+            <label for="free-trial">Prueba Libre</label>
+          </li>
+        </ul>
+      </div>
+    </fieldset>
+    <fieldset style="background-color: rgb(247, 126, 82);">
+      <legend style="border: 1px solid black; background-color: white;">Documentos Adjuntados</legend>
+      <table>
+        <tr>
+          <td style="width: 200px;">
+            <input type="checkbox" id="fotocopia-dni">
+            <label for="fotocopia-dni">Fotocopia DNI</label>
+          </td>
+          <td>
+            <input type="checkbox" id="certificado">
+            <label for="certificado">Certificado Académico</label>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <input type="checkbox" id="otros-documentos">
+            <label for="otros-documentos">Otros documentos (especifique)</label>
+            <input type="text" id="otros-documentos">
+          </td>
+        </tr>
+      </table>
+    </fieldset> <br>
+    <input type="submit" name="submit" id="submit" value="Enviar Solicitud" style="cursor: pointer;">
+  </form>
+</body>
+</html>
